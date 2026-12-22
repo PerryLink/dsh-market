@@ -6411,7 +6411,7 @@
       ]
     },
     {
-      "name": "@perrylink/dsh-claim-check",
+      "name": "dsh-claim-verify",
       "title": {
         "en": "Claim Check",
         "zh": "断言支撑核对"
@@ -6422,9 +6422,9 @@
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkBwZXJyeWxpbmsvZHNoLWNsYWltLWNoZWNrIj4KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI0IiBmaWxsPSJoc2woMTYgNDUlIDE4JSkiLz4KICA8Y2lyY2xlIGN4PSI1NyIgY3k9IjU1IiByPSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJoc2woNTYgNzAlIDYyJSkiIHN0cm9rZS13aWR0aD0iNiIvPgogIDxwYXRoIGQ9Ik04NyA1NSBMMTE1IDcwIEw4NyA4NSBaIiBmaWxsPSJoc2woMjE2IDY1JSA1OCUpIi8+Cjwvc3ZnPgo=",
       "author": "PerryLink contributors",
-      "homepage": "https://github.com/PerryLink/dsh-claim-check#readme",
+      "homepage": "https://github.com/PerryLink/dsh-claim-verify#readme",
       "repository": {
-        "url": "https://github.com/PerryLink/dsh-claim-check"
+        "url": "https://github.com/PerryLink/dsh-claim-verify"
       },
       "metadata": {
         "keywords": [
@@ -6497,7 +6497,7 @@
       ]
     },
     {
-      "name": "@perrylink/dsh-research-core",
+      "name": "dsh-research-core",
       "title": {
         "en": "Research Core (REP v1)",
         "zh": "科研证据协议（REP v1）"
@@ -6584,7 +6584,7 @@
       ]
     },
     {
-      "name": "@perrylink/dsh-research-suite",
+      "name": "dsh-research-pack",
       "title": {
         "en": "Research Suite",
         "zh": "科研套件"
@@ -6594,9 +6594,9 @@
         "zh": "一条命令装齐 12 个科研插件，并挂载 research_doctor：只读检查 REP 根目录、已挂载服务、日志与最新封印记录。"
       },
       "author": "PerryLink contributors",
-      "homepage": "https://github.com/PerryLink/dsh-research-suite#readme",
+      "homepage": "https://github.com/PerryLink/dsh-research-pack#readme",
       "repository": {
-        "url": "https://github.com/PerryLink/dsh-research-suite"
+        "url": "https://github.com/PerryLink/dsh-research-pack"
       },
       "metadata": {
         "keywords": [
